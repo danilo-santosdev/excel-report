@@ -32,7 +32,6 @@ ser aberta e recalculada por um aplicativo de planilhas.
 O projeto gera uma planilha Excel com a seguinte estrutura:
 
   Peça     Nominal   Medição   Diferença
-  ------ --------- --------- -----------
   A001       10,00     10,02        0,02
   A002       15,00     15,08        0,08
   A003       20,00     19,98       -0,02
