@@ -75,7 +75,7 @@ instalado para gerar a planilha.
 ├── calculos.xlsx     # Arquivo Excel gerado pelo programa
 ├── requirements.txt  # Dependências do projeto
 ├── preview.png       # Planilha aberta
-├── LICENSE           # Licença MIT (opcional)
+├── LICENSE           # Licença MIT
 └── README.md         # Documentação do projeto
 ```
 
